@@ -3,14 +3,14 @@
     {
       "severity": "Success",
       "title": "版本更新",
-      "message": "v26.11 已上线。",
+      "message": "v26.11.3 已上线。",
       "isClosable": false,
       "icon": "Success"
     },
     {
       "severity": "Informational",
       "title": "更新内容",
-      "message": "- 修复 8 Gen 3 漏洞解锁时选择高版本方案仍是宽容方案的问题\n- 更改 服务器地址 江苏镇江 -> 山东枣庄\n- 更新 内置 Root 管理器版本",
+      "message": "添加 8E5高版本提权 有限支持（基于 Xiaomi 17 Pro Max OS4.0.6.0）\n添加 8E高版本提权 有限支持（基于 Xiaomi 15 OS4.0.5.0）\n添加 8Gen1 内核版本 5.10.246 提权支持 （基于 Redmi K50 Ultra OS3.0.4.0）\n修改 通用线刷布局 添加重启选项 支持FDL 添加 Fastboot 下读取分区表\n添加 设备信息提示及设备选择\n修复 弹窗没有进入动画\n添加 下载签名失效时自动重试\n更改 SukiSU Ultra 更名为 SukiSU Nova",
       "isClosable": false
     },
     {
@@ -45,3 +45,5 @@
     }
   ]
 }
+
+ 
