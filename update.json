@@ -1,15 +1,15 @@
 {
-  "version": "v26.12",
-  "versionCode": 26120600,
+  "version": "v26.12.1",
+  "versionCode": 26121120,
   "downloadUrl": "http://202.189.16.90:11451/api/v1/update/file",
   "localFilePath": "Qualcomm_GPU_Tools_WinUI3.exe",
   "mirrors": [
-    "http://hk.gh-proxy.org/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12/Qualcomm_GPU_Tools_WinUI3.exe",
-    "http://gh-proxy.org/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12/Qualcomm_GPU_Tools_WinUI3.exe",
-    "https://gh.llkk.cc/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12/Qualcomm_GPU_Tools_WinUI3.exe",
-    "https://github-proxy.memory-echoes.cn/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12/Qualcomm_GPU_Tools_WinUI3.exe",
-    "https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12/Qualcomm_GPU_Tools_WinUI3.exe"
+    "http://hk.gh-proxy.org/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.1/Qualcomm_GPU_Tools_WinUI3.exe",
+    "http://gh-proxy.org/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.1/Qualcomm_GPU_Tools_WinUI3.exe",
+    "https://gh.llkk.cc/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.1/Qualcomm_GPU_Tools_WinUI3.exe",
+    "https://github-proxy.memory-echoes.cn/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.1/Qualcomm_GPU_Tools_WinUI3.exe",
+    "https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.1/Qualcomm_GPU_Tools_WinUI3.exe"
   ],
-  "releaseNotes": "- 添加 8 Gen 3 高版本提权 （基于 Xiaomi 14 Ultra OS4.0.2.0）\n- 添加 7+ Gen 3 高版本提权 （基于 Xiaomi Pad 7 OS4.0.4.0）\n- 更改 线刷包高速下载源现无需人机验证，并优化了获取速度，解决了一些设备上的兼容性问题\n- 修复 使用 8 Gen 1 5.10.246 提权分支时缺少文件的问题",
+  "releaseNotes": "- 添加 8 Gen 3 全机型提权\n- 添加 8 Elite 全机型提权\n- 添加 8 Elite Gen 5 全机型提权\n- 优化设备检测流程\n- 修复 5.10.246 提权不成功问题\n- 修改 设置内 查看教程 按钮现已可用",
   "forceUpdate": true
 }
