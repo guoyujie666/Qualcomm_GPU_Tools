@@ -1,15 +1,15 @@
 {
-  "version": "v26.12.2-Fix02",
-  "versionCode": 26122019,
+  "version": "v26.12.3",
+  "versionCode": 26122122,
   "downloadUrl": "http://202.189.6.21:11451/api/v1/update/file",
   "localFilePath": "Qualcomm_GPU_Tools_WinUI3.exe",
   "mirrors": [
-    "http://hk.gh-proxy.org/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.2-Fix02/Qualcomm_GPU_Tools_WinUI3.exe",
-    "http://gh-proxy.org/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.2-Fix02/Qualcomm_GPU_Tools_WinUI3.exe",
-    "https://gh.llkk.cc/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.2-Fix02/Qualcomm_GPU_Tools_WinUI3.exe",
-    "https://github-proxy.memory-echoes.cn/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.2-Fix02/Qualcomm_GPU_Tools_WinUI3.exe",
-    "https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.2-Fix02/Qualcomm_GPU_Tools_WinUI3.exe"
+    "http://hk.gh-proxy.org/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.3/Qualcomm_GPU_Tools_WinUI3.exe",
+    "http://gh-proxy.org/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.3/Qualcomm_GPU_Tools_WinUI3.exe",
+    "https://gh.llkk.cc/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.3/Qualcomm_GPU_Tools_WinUI3.exe",
+    "https://github-proxy.memory-echoes.cn/https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.3/Qualcomm_GPU_Tools_WinUI3.exe",
+    "https://github.com/guoyujie666/Qualcomm_GPU_Tools/releases/download/v26.12.3/Qualcomm_GPU_Tools_WinUI3.exe"
   ],
-  "releaseNotes": "Fix02:\n- 修复 下载时进度条没有变为下载进度\n\nFix01:\n- 修复 部分设备市场名称可能被截断问题\n\nv26.12.2:\n- UI 大幅度重构，使界面更易用、简洁\n- 8 Gen 3 漏洞解锁现无需刷降级小包\n- 支持 8 Gen 2 5.15.197 内核提权\n- 支持 8E6 / 8EE6 漏洞解锁 （提权尚未测试）\n- 支持 8s Gen 4 漏洞解锁，之前一直忘记加\n- 支持 Redmi K90 Ultra / K100 普通版 的特殊解锁流程\n- 添加 一键 Root / 修补镜像 页，支持 真·一键 Root，解锁后可一键刷入Root\n- 修复 下载文件时重复 403 问题，提升用户体验\n- 更改 支持预检测 Root 权限，使用其他提权文件时自动跳过提权操作\n- 更改 检测到提权需要重启时自动重启设备\n- 更改 简化了设备信息检测流程\n- 更改 赞助作者 下拉框现挪至左下角 赞助 页面\n- 修复 部分乱码文字\n- 更改 通用线刷页布局，新增“解锁/回锁”、“切换活动槽位”、“读取设备信息”等功能，并支持右键条目更改操作类型，添加刷机包设备型号和当前设备型号对比，设备不正确时会有警告提示\n- 添加 操作步骤指示器，让流程更明显\n- 更改 强制全屏以防止控件显示不全\n- 更改 绕过社区限制后记录真实版本号，使用其他功能不受阻碍\n- 更改 不支持的机型在非适用页面禁用开始按钮\n- 新增 高级选项展开时的确认提示\n- 可能还有但是我忘记了，自己探索",
+  "releaseNotes": "- 修复了可能导致降级时卡住的问题\n- 修复了下载线刷包的版本排序\n- 修复了 8 Elite Gen 5 解锁流程，解锁后刷入备份 ABL\n- 修复了 5.15.246 提权不支持新 KernelSU 的 LKM 文件的问题\n",
   "forceUpdate": true
 }
