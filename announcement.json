@@ -3,14 +3,14 @@
     {
       "severity": "Success",
       "title": "版本更新",
-      "message": "v26.12.3 已上线。",
+      "message": "v26.12.4 已上线。",
       "isClosable": false,
       "icon": "Success"
     },
     {
       "severity": "Informational",
       "title": "更新内容",
-      "message": "- 修复了可能导致降级时卡住的问题\n- 修复了下载线刷包的版本排序\n- 修复了 8 Elite Gen 5 解锁流程，解锁后刷入备份 ABL\n- 修复了 5.15.246 提权不支持新 KernelSU 的 LKM 文件的问题\n",
+      "message": "- 修复绕社区时 Kill Zygote 失败问题\n- 修复部分机型误报不支持问题",
       "isClosable": false
     },
     {
